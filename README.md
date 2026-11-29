@@ -50,7 +50,6 @@
 
 | Projet | Description | Stack |
 |---|---|---|
-| 🔭 **[OpportunityRadar](https://github.com/TON-USERNAME/OpportunityRadar)** | Veille et scoring explicable (0-100) d'opportunités d'affaires, avec dashboard analytique | Python · FastAPI · React · Gemini API |
 | 🥗 **[NutriScan AI](https://github.com/TON-USERNAME/NutriScan-AI)** | App mobile d'analyse de repas par image (calories, macros, recommandations) | Flutter · FastAPI · Gemini API |
 | 💊 **[Smart Pharma](https://github.com/TON-USERNAME/Smart-Pharma)** | Moteur de recherche de médicaments par texte, image et voix | CLIP · Whisper · Elasticsearch |
 | 🔥 **[FireGuard](https://github.com/TON-USERNAME/FireGuard)** | Application web de détection de feu, de fumée et de personnes en temps réel | YOLO11 · PyTorch · React · FastAPI |
