@@ -16,19 +16,6 @@
 
 ---
 
-### ⭐ Projet à la une : OpportunityRadar
-
-Agent IA de veille commerciale : il collecte des opportunités d'affaires publiques (appels d'offres, actualités IT et IA), les structure avec un LLM, leur attribue un **score explicable de 0 à 100** et les présente dans un dashboard.
-
-- ⚙️ **Backend** : FastAPI, SQLAlchemy, PostgreSQL, APScheduler
-- 🤖 **IA** : Gemini API, extraction JSON validée par Pydantic, scoring par règles avec justification
-- 🎨 **Frontend** : React, TypeScript, Tailwind CSS, Recharts (dark mode)
-- 🐳 **Lancement** : `docker compose up` (mode démo sans clé API)
-
-👉 [Voir le projet](https://github.com/TON-USERNAME/OpportunityRadar)
-
----
-
 ### 🛠️ Technologies
 
 **IA & Agents**
